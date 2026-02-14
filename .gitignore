@@ -1,0 +1,14 @@
+# Ignore Kaggle dataset downloads
+.cache/
+kagglehub/
+
+# Ignore large image files
+*.jpg
+*.jpeg
+*.png
+!Results/*.png  # This "un-ignores" the plots in your Results folder
+
+# Python/IDE
+__pycache__/
+.idea/
+venv/
